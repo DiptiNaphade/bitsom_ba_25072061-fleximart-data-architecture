@@ -1,0 +1,32 @@
+
+FLEXIMART DATA QUALITY REPORT
+=============================
+
+1. NUMBER OF RECORDS PROCESSED PER FILE
+---------------------------------------
+- customers_raw.csv: 26
+- products_raw.csv: 20
+- sales_raw.csv: 40
+
+2. NUMBER OF DUPLICATES REMOVED
+-------------------------------
+- Customers: 1 (Duplicate C001 removed)
+- Sales: 1 (Duplicate T001 removed)
+- Total Duplicates Removed: 2
+
+3. NUMBER OF MISSING VALUES HANDLED
+-----------------------------------
+- Customer Emails: 5 (Filled with default)
+- Product Prices: 3 (Filled with category average)
+- Product Stock: 1 (Filled with 0)
+- Sales IDs: 5 (Records dropped due to missing FKs)
+- Total Missing Values Handled: 14
+
+4. NUMBER OF RECORDS LOADED SUCCESSFULLY
+----------------------------------------
+- Customers Table: 25
+- Products Table: 20
+- Sales/Orders Tables: 35
+
+=============================
+Report Generated on: 2026-01-06 00:40:13
